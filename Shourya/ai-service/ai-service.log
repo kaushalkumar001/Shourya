@@ -1,0 +1,8 @@
+Starting AI service...
+Loading .env from: /Users/kaushalkumar9341/Desktop/she/Shourya/ai-service/.env
+OpenRouter API Key: Loaded (73 chars)
+OpenRouter API Key loaded: Yes
+INFO:     Started server process [9632]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
